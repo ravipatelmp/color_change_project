@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Basic meta setup for character encoding and responsive design -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Page Title -->
+    <title>Color Scheme Switcher</title>
+
+    <!-- External CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Main content area -->
+    <main class="container">
+
+        <!-- Page Header -->
+        <header>
+            <h1>Color Scheme Switcher</h1>
+        </header>
+
+        <!-- Color Switcher Section -->
+        <section class="color-switcher" aria-label="Color theme options">
+
+            <!-- Color buttons container -->
+            <div class="color-options">
+
+                <!-- Each button represents a color theme -->
+                <!-- Using button instead of span improves accessibility and keyboard support -->
+
+                <button 
+                    class="color-button" 
+                    id="grey" 
+                    aria-label="Switch to grey theme">
+                </button>
+
+                <button 
+                    class="color-button" 
+                    id="white" 
+                    aria-label="Switch to white theme">
+                </button>
+
+                <button 
+                    class="color-button" 
+                    id="blue" 
+                    aria-label="Switch to blue theme">
+                </button>
+
+                <button 
+                    class="color-button" 
+                    id="yellow" 
+                    aria-label="Switch to yellow theme">
+                </button>
+
+                <button 
+                    class="color-button" 
+                    id="red" 
+                    aria-label="Switch to red theme">
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- Instruction text for the user -->
+        <section class="instructions">
+            <h2>
+                Try clicking on one of the colors above
+                <span>
+                    to change the background color of this page.
+                </span>
+            </h2>
+        </section>
+
+    </main>
+
+    <!-- External JavaScript file -->
+    <!-- Placed at the bottom to improve page loading performance -->
+    <script src="script.js"></script>
+
+</body>
+</html>
